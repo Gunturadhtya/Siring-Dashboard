@@ -15,7 +15,7 @@ import plotly.express as px
 # ---------------------------------------------------------------- DATA
 # Ganti baris ini ke file CSV bersih yang asli saat sudah siap,
 # misalnya Path(__file__).parent / "data" / "siring_clean.csv"
-DATA_FILE = Path(__file__).parent / "data" / "dummy_clean.csv"
+DATA_FILE = Path(__file__).parent / "data" / "siring_clean.csv"
 IS_DUMMY = "dummy" in DATA_FILE.name
 
 REQUIRED_COLUMNS = [
